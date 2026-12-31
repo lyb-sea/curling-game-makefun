@@ -1,28 +1,17 @@
-# Curling Clash — AI Agent Edition
+# curling-game-makefun
 
-An original, complete top-down curling game in a single static file (`index.html`, inline CSS/JS).
-No network requests, no external assets, works offline in any desktop browser. Just open the file.
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/lyb-sea/curling-game-makefun/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/lyb-sea/curling-game-makefun/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 
-## How to play
-- You play **Red** against a Yellow AI. 4 ends, 8 stones per team per end.
-- **Aim:** mouse position, or arrow keys.
-- **Throw:** hold `Space` / mouse button / Throw button to charge power, release to deliver.
-- **Spin (curl):** `A`/`D` or `Q`/`E` before throwing — the stone curves more as it slows.
-- **Sweep:** while your stone slides, hold `S`, the mouse, or the Sweep button. Sweeping
-  reduces friction (stone travels farther) and straightens the curl. A sweep trail is drawn.
-- **Physics:** friction, elastic stone–stone collisions (takeouts work), hog-line removal,
-  stones leaving the sheet are out of play.
-- **Scoring:** closest stone to the button scores; one point per stone closer than the
-  opponent's best. Only one team scores per end. Hammer (last stone) passes to the
-  team that did not score; a blank end keeps the hammer.
-- HUD shows end, score, hammer, and stones remaining for both teams.
+Curling Clash: a complete curling game in one static HTML file. Play Red against a Yellow AI over 4 ends with aiming, power, curl spin, sweeping, stone collisions and hammer scoring.
 
-## Tech
-- Canvas 2D rendering: ice sheet with pebble texture, centre/tee/hog/back lines,
-  four-ring house, granite stones with rotating handles, aim guide with curl preview.
-- Deterministic, dependency-free vanilla JS (~450 lines). Screenshot scenes for review:
-  `index.html?scene=play`, `?scene=house`, `?scene=score`.
+## Run it
 
-## Files
-- `index.html` — the whole game
-- `screenshots/` — gameplay screenshots
+```sh
+Open game/index.html in a desktop browser, or run: python3 -m http.server -d game 8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=lively-gecko-62-3517&utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125) · AI agents build software for cash rewards</sub>
